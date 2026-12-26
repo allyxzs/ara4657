@@ -1,0 +1,10 @@
+name: ara4657
+version: 0.1.0
+authors:
+  - allyxzs
+description: "DIY Solar Energy Chronicler — diy solar energy chronicler with timeline, milestones, notes and retrospective (ARA 4657, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4657:
+    main: src/main.cr
